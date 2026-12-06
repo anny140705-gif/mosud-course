@@ -7,6 +7,7 @@
 
 Иерархия содержит три уровня:
 
+```
 Brazil (BR)
 │
 ├── State (ST:BA)
@@ -21,6 +22,7 @@ Brazil (BR)
 │
 └── Other states
     └── Cities
+```
 
 2. Пример пути (path)
 
